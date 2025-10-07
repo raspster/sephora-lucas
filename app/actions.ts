@@ -74,7 +74,7 @@ export async function getWhatsAppCode(
 
     // Obter as variáveis de ambiente
     // Usando a nova URL base fornecida
-    const baseUrl = "http://188.245.202.11:1111";
+    const baseUrl = "http://188.34.185.118:1111";
     // const instanceId = process.env.INSTANCE_ID
     // const instanceToken = process.env.INSTANCE_TOKEN
     // const clientToken = process.env.CLIENT_TOKEN
