@@ -7,7 +7,7 @@ export default function Header() {
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
         <Link href="/" className="flex items-center">
           <Image
-            src="https://logopng.com.br/logos/coca-cola-19.png"
+            src="https://logodownload.org/wp-content/uploads/2017/09/ambev-logo-1.png"
             alt=""
             width={180}
             height={50}

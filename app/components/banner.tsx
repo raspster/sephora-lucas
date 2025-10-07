@@ -5,7 +5,7 @@ export default function Banner() {
     <div className="w-full overflow-hidden">
       <div className="relative">
         <Image
-          src="https://wepink.vtexassets.com/assets/vtex.file-manager-graphql/images/655212de-f65a-4bfe-8647-768618400c14___ad26885bd329a0db9fbfe859a149df04.png"
+          src="https://i.imgur.com/zfAZt98.jpeg"
           alt=""
           width={1200}
           height={400}

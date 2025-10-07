@@ -7,7 +7,7 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Coca Cola :: Bem-vindos ao seu único e essencial mundo rosa",
+  title: "Ambev :: Bem-vindos ao seu único e essencial mundo rosa",
   description: "O seu único, essencial e potente mundo rosa! Recorde em vendas no mercado brasileiro.",
 }
 
