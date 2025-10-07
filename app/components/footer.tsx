@@ -20,7 +20,7 @@ export default function Footer() {
       <div className="container mx-auto px-4">
         <div className="flex flex-wrap justify-center text-sm md:text-base gap-y-2">
           <Link href="#" className="px-3 py-1 text-gray-700 hover:text-[#ff0030]">
-            Sobre a Ambev
+            Sobre a Sephora
           </Link>
           <Link href="#" className="px-3 py-1 text-gray-700 hover:text-[#ff0030]">
             Produtos e Serviços
@@ -66,12 +66,12 @@ export default function Footer() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center mb-4 md:mb-0">
-              <Image src="https://logodownload.org/wp-content/uploads/2017/09/ambev-logo-1.png" alt="" width={120} height={40} className="h-8 w-auto" />
-              <span className="text-sm text-gray-500 ml-4">©2025 Ambev - Todos os direitos reservados</span>
+              <Image src="https://logodownload.org/wp-content/uploads/2021/06/sephora-logo.png" alt="" width={120} height={40} className="h-8 w-auto" />
+              <span className="text-sm text-gray-500 ml-4">©2025 Sephora - Todos os direitos reservados</span>
             </div>
 
             <div className="flex items-center">
-              <div className="mr-4 text-sm text-gray-500">Visite a Ambev:</div>
+              <div className="mr-4 text-sm text-gray-500">Visite a Sephora:</div>
               <div className="flex space-x-2">
                 <Link
                   href="#"

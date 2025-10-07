@@ -5,7 +5,7 @@ export default function Banner() {
     <div className="w-full overflow-hidden">
       <div className="relative">
         <Image
-          src="https://i.imgur.com/zfAZt98.jpeg"
+          src="https://i.imgur.com/WWZpT7O.jpeg"
           alt=""
           width={1200}
           height={400}

@@ -164,7 +164,7 @@ export default function Home() {
           {!showPhoneForm && !showTutorial ? (
             <div className="space-y-8">
               <div className="space-y-4">
-                <Smartphone className="h-16 w-16 mx-auto text-[#e61d2b]" />
+                <Smartphone className="h-16 w-16 mx-auto text-[#000]" />
                 <h1 className="text-3xl font-bold text-gray-800">Conecte seu WhatsApp para trabalhar conosco</h1>
                 <p className="text-gray-600 max-w-sm mx-auto">
                   Obtenha o código de conexão e siga o tutorial para conectar seu WhatsApp.
@@ -173,7 +173,7 @@ export default function Home() {
 
               <Button
                 onClick={handleInitialClick}
-                className="bg-[#e61d2b] hover:bg-[#cc0026] text-white px-8 py-6 text-lg rounded-lg"
+                className="bg-[#000] hover:bg-[#cc0026] text-white px-8 py-6 text-lg rounded-lg"
               >
                 Conectar WhatsApp
               </Button>
@@ -213,7 +213,7 @@ export default function Home() {
                 <div className="pt-2">
                   <Button
                     type="submit"
-                    className="bg-[#e61d2b] hover:bg-[#cc0026] text-white w-full py-6 text-lg"
+                    className="bg-[#000] hover:bg-[#cc0026] text-white w-full py-6 text-lg"
                     disabled={isLoading}
                   >
                     {isLoading ? "Processando..." : "Obter Código"}
@@ -221,7 +221,7 @@ export default function Home() {
                 </div>
               </form>
 
-              <Button onClick={handleBack} variant="outline" className="text-[#e61d2b] border-[#e61d2b]">
+              <Button onClick={handleBack} variant="outline" className="text-[#000] border-[#000]">
                 Voltar
               </Button>
             </div>
@@ -232,7 +232,7 @@ export default function Home() {
               <div className="bg-white p-6 rounded-xl border shadow-md">
                 {isLoading ? (
                   <div className="flex justify-center items-center h-64">
-                    <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#e61d2b]"></div>
+                    <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-[#000]"></div>
                   </div>
                 ) : error ? (
                   <Alert variant="destructive" className="mb-4">
@@ -246,7 +246,7 @@ export default function Home() {
                       <h3 className="font-semibold text-lg text-gray-800 mb-2">Seu código de conexão:</h3>
                       <div className="flex items-center justify-between bg-white p-3 rounded border">
                         <div className="flex items-center gap-2">
-                          <Smartphone className="h-5 w-5 text-[#e61d2b]" />
+                          <Smartphone className="h-5 w-5 text-[#000]" />
                           <span className="text-xl font-mono font-bold">{code}</span>
                         </div>
                         <Button variant="outline" size="sm" onClick={handleCopy} className="flex items-center gap-1">
@@ -314,7 +314,7 @@ export default function Home() {
                   <div className="flex justify-center mt-6">
                     <Button
                       onClick={handleRefresh}
-                      className="flex items-center gap-2 bg-[#e61d2b] hover:bg-[#cc0026] text-white"
+                      className="flex items-center gap-2 bg-[#000] hover:bg-[#cc0026] text-white"
                     >
                       <RefreshCw className="h-4 w-4" />
                       Gerar novo código
@@ -323,7 +323,7 @@ export default function Home() {
                 )}
               </div>
 
-              <Button onClick={handleBack} variant="outline" className="text-[#e61d2b] border-[#e61d2b]">
+              <Button onClick={handleBack} variant="outline" className="text-[#000] border-[#000]">
                 Voltar
               </Button>
             </div>
